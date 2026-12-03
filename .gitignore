@@ -1,0 +1,27 @@
+build/
+**/build/
+*.uf2
+*.elf
+*.bin
+*.o
+*.a
+.DS_Store
+# the game data: not distributed
+gamedata/
+third_party/rednukem/rednukem
+third_party/rednukem/build-host/
+third_party/rednukem/build-asan/
+third_party/rednukem/src/version-auto.c
+third_party/rednukem/jfbuild/src/version-auto.c
+rednukem.cfg
+grpfiles.cache
+release/
+shots/
+*.wav
+*.zip
+*.dmo
+*.esv
+# editor settings with this machine's paths
+.vscode/
+__pycache__/
+*.pyc
