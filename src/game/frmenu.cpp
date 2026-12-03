@@ -425,7 +425,7 @@ static int text(int x, int y, const char *s, int shade, int pal) {
 
 static void text_right(int x1, int y, const char *s, int shade, int pal) { text(x1 - text_w(s), y, s, shade, pal); }
 
-#if FRANK_VIDEO_OUT_COMPOSITE
+#if 1   /* frank-redneck: Redneck's MINIFONT at half size is unreadable on every output: the board's 6x8 font */
 /* Composite: MINIFONT's 3x5 letters do not survive the signal, so the help
  * and the page preview are in the board's 6x8 font, light grey and yellow */
 extern "C" {
@@ -481,10 +481,13 @@ static int pulse(void) { return 4 - (sintable[(tick << 5) & 2047] >> 11); }
 
 /* the game's slider (bar_ in menues.c, full size): v of lo..hi */
 static void slider(int x, int y, int v, int lo, int hi) {
-    const int xloc = hi > lo ? (v - lo) * 63 / (hi - lo) : 0;
-    y -= 2;
-    rotatesprite((x << 16) + (22 << 16), (y << 16) - (3 << 16), FZ, 0, SLIDEBAR, 0, 0, 10, 0, 0, xdim - 1, ydim - 1);
-    rotatesprite((x << 16) + ((xloc + 1) << 16), (y << 16) + (1 << 16), FZ, 0, SLIDEBAR + 1, 0, 0, 10, 0, 0, xdim - 1, ydim - 1);
+    /* frank-redneck: a plain bar in the window's colours (Redneck's
+     * SLIDEBAR at half size came out a broken sliver) */
+    const int x0 = x + 22, x1 = x0 + 68, y0 = y - 3, y1 = y + 4;
+    const int w = hi > lo ? (v - lo) * (x1 - x0 - 4) / (hi - lo) : 0;
+    fill(x0, y0, x1, y1, c_edge_dk);
+    fill(x0 + 1, y0 + 1, x1 - 1, y1 - 1, 0);
+    fill(x0 + 2, y0 + 2, x0 + 2 + w, y1 - 2, c_edge);
 }
 
 /* palookups of the game's fonts: 0 as drawn, 2 red, 7 yellow */
@@ -496,7 +499,7 @@ static void slider(int x, int y, int v, int lo, int hi) {
 #if FRANK_VIDEO_OUT_COMPOSITE
 #define SH_DIM 6
 #else
-#define SH_DIM 16
+#define SH_DIM 8     /* frank-redneck: was 16 (Duke's); Redneck's letters at half size went to mud */
 #endif
 
 /* layout (the game's 320x200) */
@@ -793,7 +796,7 @@ extern "C" void frmenu_run(void (*poll)(void)) {
     c_edge = nearest(EDGE_RGB);
     c_edge_dk = nearest(EDGE_DK_RGB);
     c_sel = nearest(SEL_RGB);
-#if FRANK_VIDEO_OUT_COMPOSITE
+#if 1   /* frank-redneck: Redneck's MINIFONT at half size is unreadable on every output: the board's 6x8 font */
     c_mini = nearest(224, 224, 224);
     c_mini_value = nearest(255, 208, 64);
 #endif
