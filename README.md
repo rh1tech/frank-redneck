@@ -97,7 +97,9 @@ menu changes the keys). A USB gamepad:
 F12 (or a gamepad's Select+Start) opens the settings over the paused game,
 drawn in the look of the game's own menus:
 
-- **Sound**: the output (what the board has), it switches at once; the
+- **Sound**: the output (the board's DAC by default: the picture is plain
+  DVI, which every monitor shows, until the sound goes to HDMI; Del held at
+  power-on brings DVI back and the sound off HDMI; what the board has), it switches at once; the
   board's volume; stereo, swapped or mono; the effects and the CD music on
   or off and their volumes; Leonard's talk, the ambience
 - **Mouse**: mouse look, inverted look, the game's sensitivity, the board's
