@@ -16,8 +16,8 @@
       "excerpt": "Redneck Rampage. Xatrix's 1997 shooter with its music.",
       "summary": "Redneck Rampage. Xatrix's 1997 shooter with its music. You need the original game files. Based on Rednukem.",
       "highlights": [
-        "Rednukem on JFBuild, on every board frank-sdk drives.",
-        "HDMI, VGA or composite TV.",
+        "Sound effects and the CD music.",
+        "HDMI, VGA or a TV, depending on the board.",
         "USB keyboard, mouse or gamepad."
       ]
     },
@@ -25,36 +25,36 @@
       "excerpt": "Redneck Rampage. Шутер Xatrix 1997 года с музыкой.",
       "summary": "Redneck Rampage. Шутер Xatrix 1997 года с музыкой. Нужны файлы оригинальной игры. В основе Rednukem.",
       "highlights": [
-        "Rednukem на JFBuild — на любой плате frank-sdk.",
-        "HDMI, VGA или композитный выход.",
-        "USB-клавиатура, мышь или геймпад."
+        "Звуки и музыка с CD.",
+        "HDMI, VGA или телевизор — смотря какая плата.",
+        "Клавиатура, мышь или геймпад USB."
       ]
     },
     "uk": {
       "excerpt": "Redneck Rampage. Шутер Xatrix 1997 року з музикою.",
       "summary": "Redneck Rampage. Шутер Xatrix 1997 року з музикою. Потрібні файли оригінальної гри. В основі Rednukem.",
       "highlights": [
-        "Rednukem на JFBuild — на будь-якій платі frank-sdk.",
-        "HDMI, VGA або композитний вихід.",
-        "USB-клавіатура, миша чи геймпад."
+        "Звуки та музика з CD.",
+        "HDMI, VGA або телевізор — залежно від плати.",
+        "Клавіатура, миша або геймпад USB."
       ]
     },
     "be": {
       "excerpt": "Redneck Rampage. Шутар Xatrix 1997 года з музыкай.",
       "summary": "Redneck Rampage. Шутар Xatrix 1997 года з музыкай. Патрэбны файлы арыгінальнай гульні. У аснове Rednukem.",
       "highlights": [
-        "Rednukem на JFBuild — на любой плаце frank-sdk.",
-        "HDMI, VGA або кампазітны выхад.",
-        "USB-клавіятура, мыш ці геймпад."
+        "Гукі і музыка з CD.",
+        "HDMI, VGA або тэлевізар — у залежнасці ад платы.",
+        "Клавіятура, мыш або геймпад USB."
       ]
     },
     "de": {
       "excerpt": "Redneck Rampage. Der Shooter von Xatrix aus dem Jahr 1997, mit Musik.",
       "summary": "Redneck Rampage. Der Shooter von Xatrix aus dem Jahr 1997, mit Musik. Du brauchst die originalen Spieldateien. Basiert auf Rednukem.",
       "highlights": [
-        "Rednukem auf JFBuild, auf jeder Platine, die frank-sdk unterstützt.",
-        "HDMI, VGA oder Composite-TV.",
-        "USB-Tastatur, -Maus oder -Gamepad."
+        "Geräusche und die CD-Musik.",
+        "HDMI, VGA oder Fernseher, je nach Platine.",
+        "Tastatur, Maus oder Gamepad über USB."
       ]
     }
   },
